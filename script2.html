@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire d'inscription</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container mt-5">
+    <div class="card shadow p-4">
+       <div class="text-center mb-4 text-primary "><h2 >Formulaire d'inscription</h2></div> 
+
+        <form action="" method="">
+
+            <!-- Nom -->
+            <div class="mb-3">
+                <label class="form-label">Nom :</label>
+                <input type="text" id="nom" name="nom" class="form-control" required>
+                <div id="errnom" class="text-danger"></div>
+            </div>
+
+            <!-- Prenom -->
+            <div class="mb-3">
+                <label class="form-label">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" class="form-control" required>
+                <div id="errprenom" class="text-danger"></div>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label class="form-label">Email :</label>
+                <input type="email" id="email" name="email" class="form-control" required>
+                <div id="erremail" class="text-danger"></div>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+                <label class="form-label">Mot de passe :</label>
+                <input type="password" id="password" name="password" class="form-control" minlength="6" required>
+                <div id="errmotpasse" class="text-danger"></div>
+            </div>
+
+            <!-- Date -->
+            <div class="mb-3">
+                <label class="form-label">Date de naissance :</label>
+                <input type="date" id="date" name="date" class="form-control">
+                <div id="errdate" class="text-danger"></div>
+            </div>
+
+            <!-- Genre -->
+            <div class="mb-3">
+                <label class="form-label">Genre :</label><br>
+
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="genre" value="Homme">
+                    <label class="form-check-label">Homme</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="genre" value="Femme">
+                    <label class="form-check-label">Femme</label>
+                </div>
+
+                <div id="errgenre" class="text-danger"></div>
+            </div>
+
+            <!-- Ville -->
+            <div class="mb-3">
+                <label class="form-label">Ville :</label>
+                <select name="ville" id="ville" class="form-select">
+                    <option value="">-- Choisir une ville --</option>
+                    <option value="Marrakech">Marrakech</option>
+                    <option value="Casablanca">Casablanca</option>
+                    <option value="Rabat">Rabat</option>
+                </select>
+                <div id="errville" class="text-danger"></div>
+            </div>
+
+            <!-- Conditions -->
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" name="conditions" id="conditions" required>
+                <label class="form-check-label">
+                    J'accepte les conditions d'utilisation
+                </label>
+                <div id="errcondition" class="text-danger"></div>
+            </div>
+
+            <!-- Buttons -->
+            <div class=" justify-content-between">
+                <button type="submit" id="btn_inscr" class="btn btn-primary">
+                    S'inscrire
+                </button>
+                <button type="reset" class="btn btn-secondary">
+                    Annuler
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<!-- TABLE -->
+<div class="container mt-5">
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Nom</th>
+                <th>Prenom</th>
+                <th>Email</th>
+                <th>Password</th>
+                <th>Date</th>
+                <th>Genre</th>
+                <th>Ville</th>
+                <th>Condition</th>
+            </tr>
+        </thead>
+        <tbody id="table_body"></tbody>
+    </table>
+</div>
+<script src="script2.js"></script>
+</body>
+</html>
